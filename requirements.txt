@@ -1,0 +1,5 @@
+# 运行必需依赖（Python 3.10+；其余如 SQLite、PNG 验证码生成、unittest 均使用标准库）
+Flask>=3.0.0
+
+# 可选：如果你希望使用 pytest 运行 tests/ 目录下的测试，可取消下方注释
+# pytest>=8.0.0
