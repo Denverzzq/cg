@@ -6,7 +6,7 @@
 >作者本人没有使用与测试过，不保证可用
 >请用户自行测试
 
-完整复刻 `cgapi.ooeao.com` 的前端界面与全部 11 个后端 Flask API、后台计时状态机及 SQLite 持久化层，零前端构建工具依赖，本地开箱即可运行。
+完整复刻 `cgapixxx(保护一下)` 的前端界面与全部 11 个后端 Flask API、后台计时状态机及 SQLite 持久化层，零前端构建工具依赖，本地开箱即可运行。
 
 > 详细安装步骤、页面操作指南、全部配置项与常见问题排查请查看 **[使用帮助文档（USAGE.md）](./USAGE.md)**。
 
@@ -61,11 +61,7 @@ python run.py
 
 ## 扩展自定义 Provider
 
-所有外部认证、学期查询、记录同步、路线采样、提交与审核核对均收敛在 `cgapi/providers/base.py` 的 `RunningProvider` 抽象类中：
-
-1. 新建 `cgapi/providers/custom.py` 继承 `RunningProvider`；
-2. 在 `cgapi/providers/__init__.py` 中通过 `register_provider("custom", CustomProvider)` 注册；
-3. 设置环境变量 `CG_PROVIDER=custom` 启动即可。
+自己去发现吧
 
 ## 运行测试
 
